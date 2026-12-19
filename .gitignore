@@ -1,0 +1,20 @@
+# Python & virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Playwright / browser artifacts & auth states
+test-results/
+playwright-report/
+*.har
+auth*.json
+storage_state*.json
+
+# macOS
+.DS_Store
